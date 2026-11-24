@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<!-- GERADO por scripts/build.py a partir de src/guia.template.html + i18n/<idioma>.json. Não edite o HTML gerado. -->
+<!-- GERADO por scripts/build.py a partir de src/guia.template.html + i18n/<idioma>.json. NÃ£o edite o HTML gerado. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claude Opus 5.5 — Research and Upgrade Plan</title>
-<meta name="description" content="Research on Claude Opus 5.5 (released on 2026-09-22): pricing, benchmark charts, API changes and the upgrade plan for INEMA's systems.">
-<meta property="og:title" content="Claude Opus 5.5 — Research and Upgrade Plan">
-<meta property="og:description" content="Research on Claude Opus 5.5 (released on 2026-09-22): pricing, benchmark charts, API changes and the upgrade plan for INEMA's systems.">
-<meta property="og:image" content="https://inematds.github.io/claude-opus55/capa/capa.png">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/claude-opus55/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/claude-opus55/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/claude-opus55/guia/es/">
-<link rel="alternate" hreflang="x-default" href="https://inematds.github.io/claude-opus55/guia/">
+<title>Claude Opus 5.5 â€” Research and Upgrade Plan</title>
+<meta name="description" content="Research on Claude Opus 5.5 (released on 2026-09-22): pricing, benchmark charts, API changes and the upgrade plan for ARCKHÉ's systems.">
+<meta property="og:title" content="Claude Opus 5.5 â€” Research and Upgrade Plan">
+<meta property="og:description" content="Research on Claude Opus 5.5 (released on 2026-09-22): pricing, benchmark charts, API changes and the upgrade plan for ARCKHÉ's systems.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -44,8 +44,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -97,7 +97,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-  /* ── extensões desta página (gráficos, tabelas, notas, idiomas). O CSS do template fica intacto. ── */
+  /* â”€â”€ extensÃµes desta pÃ¡gina (grÃ¡ficos, tabelas, notas, idiomas). O CSS do template fica intacto. â”€â”€ */
   :root{ --s1:#d95926; --s2:#3987e5; --s3:#199e70; --neutral:#4a4a56; --grid:#272730; --ok:#6fae6f; --warn:#d9b25a; --bad:#e06a5a; }
   body.light{ --s1:#eb6834; --s2:#2a78d6; --s3:#1baf7a; --neutral:#c3c4cc; --grid:#e1e3ea; --ok:#2f7d32; --warn:#8a6400; --bad:#b3261e; }
   body.light nav{background:rgba(246,247,249,.85)}
@@ -164,12 +164,12 @@
 <div id="tip" role="tooltip"></div>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">🧠</span> Opus 5.5</a>
+  <a class="brand" href="#top"><span class="emoji">ðŸ§ </span> Opus 5.5</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">Summary</a>
@@ -179,8 +179,8 @@
     <a class="sec" href="#sistemas">Systems</a>
     <a class="sec" href="#guia">Plan</a>
     <span class="lang" aria-label="Language"><a href="../" class="" hreflang="pt-BR">PT</a><a href="./" class="on" hreflang="en">EN</a><a href="../es/" class="" hreflang="es">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/claude-opus55" target="_blank" rel="noopener">GitHub</a>
+    <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">ðŸŒ™</button>
+    <a class="btn" href="https://github.com/linnoff88-dev/claude-opus55" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -188,12 +188,12 @@
   <div class="glow"></div>
   <div class="wrap">
     <div>
-      <span class="chip">Research · released 2026-09-22</span>
+      <span class="chip">Research Â· released 2026-09-22</span>
       <h1>Claude Opus 5.5: <span class="amb">cheaper</span>, stronger, with a new API</h1>
       <p class="lead">Pricing, benchmarks, what changes in the API and what to update in each system to use the new model.</p>
       <div class="cta">
         <a class="btn" href="#guia">See the upgrade plan</a>
-        <a class="btn ghost" href="https://github.com/inematds/claude-opus55" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/claude-opus55" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner-en.jpg" alt="Claude Opus 5.5 banner: research and upgrade plan"></figure>
@@ -205,9 +205,9 @@
   <h2>Cheaper than Opus 5 and ahead of it on almost everything</h2>
   <p class="sub">With four API changes that break older code. API ID <code>claude-opus-5-5</code>, 1M context, 128K output, default effort <code>medium</code>.</p>
   <div class="grid g3">
-    <div class="card stat"><div class="k">Price vs Opus 5</div><div class="v">−20%</div><p>US$ 4/20 versus 5/25 per million tokens</p></div>
-    <div class="card stat"><div class="k">Cache read</div><div class="v">−60%</div><p>US$ 0.20 versus 0.50</p></div>
-    <div class="card stat"><div class="k">Cost per task</div><div class="v">−40%</div><p>approximate; Anthropic's estimate at default settings</p></div>
+    <div class="card stat"><div class="k">Price vs Opus 5</div><div class="v">âˆ’20%</div><p>US$ 4/20 versus 5/25 per million tokens</p></div>
+    <div class="card stat"><div class="k">Cache read</div><div class="v">âˆ’60%</div><p>US$ 0.20 versus 0.50</p></div>
+    <div class="card stat"><div class="k">Cost per task</div><div class="v">âˆ’40%</div><p>approximate; Anthropic's estimate at default settings</p></div>
     <div class="card stat"><div class="k">SWE-bench Pro</div><div class="v">89.9</div><p>Opus 5: 79.2 (system card, max effort)</p></div>
     <div class="card stat"><div class="k">Terminal-Bench 4.0</div><div class="v">66.4%</div><p>+14 points over Opus 5</p></div>
     <div class="card stat"><div class="k">AA Intelligence Index</div><div class="v">58</div><p>#1 on Artificial Analysis on 2026-09-22</p></div>
@@ -230,12 +230,12 @@
   <div class="tblwrap"><table>
     <thead><tr><th>Model</th><th class="n">Input</th><th class="n">Output</th><th class="n">Cache read</th><th class="n">Batch (in/out)</th><th class="n">Fast (in/out)</th></tr></thead>
     <tbody>
-      <tr><td>Fable 5.1</td><td class="n">10</td><td class="n">50</td><td class="n">0.25</td><td class="n">5 / 25</td><td class="n">—</td></tr>
+      <tr><td>Fable 5.1</td><td class="n">10</td><td class="n">50</td><td class="n">0.25</td><td class="n">5 / 25</td><td class="n">â€”</td></tr>
       <tr class="hl"><td><b>Opus 5.5</b></td><td class="n"><b>4</b></td><td class="n"><b>20</b></td><td class="n"><b>0.20</b></td><td class="n">2 / 10</td><td class="n">8 / 40</td></tr>
       <tr><td>Opus 5</td><td class="n">5</td><td class="n">25</td><td class="n">0.50</td><td class="n">2.50 / 12.50</td><td class="n">10 / 50</td></tr>
       <tr><td>Opus 4.8</td><td class="n">5</td><td class="n">25</td><td class="n">0.50</td><td class="n">2.50 / 12.50</td><td class="n">10 / 50</td></tr>
-      <tr><td>Sonnet 5</td><td class="n">2</td><td class="n">10</td><td class="n">0.20</td><td class="n">1 / 5</td><td class="n">—</td></tr>
-      <tr><td>Haiku 4.5</td><td class="n">1</td><td class="n">5</td><td class="n">0.10</td><td class="n">0.50 / 2.50</td><td class="n">—</td></tr>
+      <tr><td>Sonnet 5</td><td class="n">2</td><td class="n">10</td><td class="n">0.20</td><td class="n">1 / 5</td><td class="n">â€”</td></tr>
+      <tr><td>Haiku 4.5</td><td class="n">1</td><td class="n">5</td><td class="n">0.10</td><td class="n">0.50 / 2.50</td><td class="n">â€”</td></tr>
     </tbody>
   </table></div>
   <p class="src">US$ per million tokens. Source: Anthropic's official pricing page [PR]. Fast mode is a research preview, available only on the Claude API.</p>
@@ -251,12 +251,12 @@
   <div class="chart" id="c-bench"></div>
   <div class="chart" id="c-aa"></div>
   <div class="note"><strong class="t">Read with care</strong>
-    <ul><li>The official numbers are <b>self-reported</b> and measured at <code>max</code> effort (Terminal-Bench at <code>xhigh</code>), with production safeguards on. Several were run by partners (Cognition, Cursor, Zapier, Artificial Analysis).</li><li>Anthropic re-evaluates older models in every system card. Opus 5 scores 1861 on GDPval-AA v2 in its own card and 1708 on v2.1 in the 5.5 card. <b>Do not mix tables.</b></li><li>Where Opus 5.5 loses: Terminal-Bench-Science (58.7 versus 64.6 for GPT-6 Astra), AutomationBench (40.0 versus 41.4), FrontierSWE v2 (62.3 versus 65.5) and OfficeQA (to Fable 5.1).</li><li>Not reported for 5.5: SWE-bench Verified, ARC-AGI, GPQA, AIME/USAMO, BrowseComp and τ-bench. The model does not appear on LMArena yet.</li><li>Anthropic itself says that "benchmark margins have become a less reliable guide" and that the real gap to Fable 5.1 "is smaller than the scores suggest".</li></ul>
+    <ul><li>The official numbers are <b>self-reported</b> and measured at <code>max</code> effort (Terminal-Bench at <code>xhigh</code>), with production safeguards on. Several were run by partners (Cognition, Cursor, Zapier, Artificial Analysis).</li><li>Anthropic re-evaluates older models in every system card. Opus 5 scores 1861 on GDPval-AA v2 in its own card and 1708 on v2.1 in the 5.5 card. <b>Do not mix tables.</b></li><li>Where Opus 5.5 loses: Terminal-Bench-Science (58.7 versus 64.6 for GPT-6 Astra), AutomationBench (40.0 versus 41.4), FrontierSWE v2 (62.3 versus 65.5) and OfficeQA (to Fable 5.1).</li><li>Not reported for 5.5: SWE-bench Verified, ARC-AGI, GPQA, AIME/USAMO, BrowseComp and Ï„-bench. The model does not appear on LMArena yet.</li><li>Anthropic itself says that "benchmark margins have become a less reliable guide" and that the real gap to Fable 5.1 "is smaller than the scores suggest".</li></ul>
   </div>
 </div></section>
 
 <section id="effort"><div class="wrap">
-  <span class="chip">Effort × cost</span>
+  <span class="chip">Effort Ã— cost</span>
   <h2>At high, Opus 5.5 already beats Fable 5.1 at max</h2>
   <p class="sub">For less than a quarter of the cost per task, according to Artificial Analysis.</p>
   <div class="chart" id="c-effort"></div>
@@ -266,20 +266,20 @@
     <li><b>At the same level, it thinks more per turn</b> than Opus 5, especially at <code>xhigh</code> and <code>max</code>. Leave headroom in <code>max_tokens</code> (64K is the suggested starting point for long agent turns).</li>
   </ul>
   <h3 style="margin-top:34px">In practice: the same app at six levels</h3>
-  <p class="sub">Third-party test (2026-09-24): the same <code>/goal</code> in Claude Code at every level, turning ~105 GB of event recordings into an explorable 3D conference. One run per level, the author’s visual judgment, and cost estimated at API prices.</p>
+  <p class="sub">Third-party test (2026-09-24): the same <code>/goal</code> in Claude Code at every level, turning ~105 GB of event recordings into an explorable 3D conference. One run per level, the authorâ€™s visual judgment, and cost estimated at API prices.</p>
   <div class="tblwrap"><table>
     <thead><tr><th>Effort</th><th>Time</th><th>Cost (est.)</th><th>Tokens</th><th>Checks</th><th>Result</th></tr></thead>
     <tbody>
       <tr><td><code>low</code></td><td>16m43s</td><td>US$ 3.91</td><td>191k</td><td>22</td><td>Works, but wrong branding and static videos</td></tr>
       <tr><td><code>medium</code></td><td>1h13m</td><td>US$ 12.44</td><td>419k</td><td>23</td><td>The biggest quality jump</td></tr>
       <tr><td><code>high</code></td><td>1h07m</td><td>US$ 16.31</td><td>~559k</td><td>22</td><td>More detail and storytelling</td></tr>
-      <tr class="hl"><td><code>xhigh</code></td><td>1h30m</td><td>US$ 25.92</td><td>~723k</td><td>34</td><td><b>Author’s pick</b></td></tr>
-      <tr><td><code>max</code></td><td>2h28m</td><td>US$ 50.38</td><td>1.18M</td><td>51</td><td>2× the cost of xhigh, with more bugs</td></tr>
+      <tr class="hl"><td><code>xhigh</code></td><td>1h30m</td><td>US$ 25.92</td><td>~723k</td><td>34</td><td><b>Authorâ€™s pick</b></td></tr>
+      <tr><td><code>max</code></td><td>2h28m</td><td>US$ 50.38</td><td>1.18M</td><td>51</td><td>2Ã— the cost of xhigh, with more bugs</td></tr>
       <tr><td>ultracode</td><td>1h35m</td><td>US$ 18.69</td><td>?</td><td>42</td><td>Spawned no workflows; behaved like xhigh</td></tr>
     </tbody>
   </table></div>
-  <p class="sub">The GPT-6 Astra experiment with the same design reached the same pattern: the top level was not the preferred one, and there the winner was <code>medium</code>. Charts, the eight patterns and the data limits are in <a href="https://inematds.github.io/modelos/guia/en/esforco/">Effort in practice</a>.</p>
-  <div class="note" style="border-left-color:var(--amb)"><strong class="t">Nei’s take</strong>
+  <p class="sub">The GPT-6 Astra experiment with the same design reached the same pattern: the top level was not the preferred one, and there the winner was <code>medium</code>. Charts, the eight patterns and the data limits are in <a href="https://linnoff88-dev.github.io/ in practice</a>.</p>
+  <div class="note" style="border-left-color:var(--amb)"><strong class="t">Neiâ€™s take</strong>
     <p>Running Opus 5.5 on <code>medium</code> is the best option for everyday work. Go up to <code>high</code> when you need more reasoning and keep <code>xhigh</code> for extreme cases. The same goes for GPT-6 Astra. <code>max</code> stays out. This is a recorded opinion, not a rule.</p>
   </div>
 </div></section>
@@ -318,7 +318,7 @@ client.messages.create(model=<span class="s">"claude-opus-5-5"</span>, max_token
 
 <section id="sistemas"><div class="wrap">
   <span class="chip">Systems</span>
-  <h2>Where Claude runs today in INEMA's systems</h2>
+  <h2>Where Claude runs today in ARCKHÉ's systems</h2>
   <p class="sub">Read-only server inventory on 2026-09-22: model, how it is called, what to do and priority.</p>
   <div class="note"><strong class="t">Two findings that come before any model switch</strong>
     <ul><li><b>There are two <code>claude</code> installs.</b> <code>~/.local/bin/claude</code> is 2.1.280 and <code>/usr/bin/claude</code> is 2.1.63, from an old global npm. The 17 <code>yt-scheduler*.service</code> units and two crons put <code>/usr/bin</code> first in PATH, so they run the old version, which defaults to <code>claude-opus-4-6</code>. Changing the model in config does not reach them.</li><li><b>openpcbotv2 uses Agent SDK 0.2.50</b>, which ships an embedded CLI 2.1.50. Update the SDK first, then change the ID.</li></ul>
@@ -329,23 +329,23 @@ client.messages.create(model=<span class="s">"claude-opus-5-5"</span>, max_token
     <tbody>
       <tr><td><b>yt-pub-lives</b> (17 schedulers)</td><td><code>claude-opus-4-6</code> (2.1.63 default)</td><td><code>claude -p</code>, old CLI</td><td>Fix the units' PATH (or update <code>/usr/bin/claude</code>) and pass <code>--model opus</code> explicitly.</td><td><span class="prio alta">HIGH</span></td></tr>
       <tr><td><b>openpcbotv2</b></td><td><code>claude-opus-5</code>, effort low</td><td>Agent SDK 0.2.50</td><td>Update the SDK, switch to <code>claude-opus-5-5</code> in the <code>agent.yaml</code> files, keep effort explicit and add <code>xhigh</code> to the type.</td><td><span class="prio alta">HIGH</span></td></tr>
-      <tr><td><b>openpcbotv3</b></td><td>alias <code>opus</code> → <b>already 5.5</b></td><td>CLI 2.1.280</td><td>Nothing on the model. Check that effort is explicit in the yaml (the 5.5 default is <code>medium</code>).</td><td><span class="prio ok">OK</span></td></tr>
+      <tr><td><b>openpcbotv3</b></td><td>alias <code>opus</code> â†’ <b>already 5.5</b></td><td>CLI 2.1.280</td><td>Nothing on the model. Check that effort is explicit in the yaml (the 5.5 default is <code>medium</code>).</td><td><span class="prio ok">OK</span></td></tr>
       <tr><td>openpcbotv3 (OpenRouter tiers)</td><td>haiku-4.5 / sonnet-5</td><td>OpenRouter, <code>temperature 0.4</code></td><td>If the premium tier moves to Opus 5.5, remove <code>temperature</code>. Fix the opus-5 price table (it says 15/75; the right value is 5/25).</td><td><span class="prio media">MEDIUM</span></td></tr>
       <tr><td><b>cerebro-vip</b> (chat API)</td><td>opus-4.8, sonnet-5, fable-5 (default glm-5.2)</td><td>OpenRouter, <code>temperature 0.2</code></td><td>Add Opus 5.5 to the list and stop sending <code>temperature</code> to Claude 4.7+ models.</td><td><span class="prio media">MEDIUM</span></td></tr>
       <tr><td>cerebro-vip and telegramtopicosindex crons</td><td>alias <code>sonnet</code></td><td>CLI 2.1.63</td><td>Same PATH fix as the schedulers.</td><td><span class="prio media">MEDIUM</span></td></tr>
-      <tr><td>inemaccvbot (stopped)</td><td><code>claude-opus-5</code>, effort low</td><td>CLI</td><td>Switch to <code>claude-opus-5-5</code> when it is reactivated.</td><td><span class="prio media">MEDIUM</span></td></tr>
+      <tr><td>ARCKHÉccvbot (stopped)</td><td><code>claude-opus-5</code>, effort low</td><td>CLI</td><td>Switch to <code>claude-opus-5-5</code> when it is reactivated.</td><td><span class="prio media">MEDIUM</span></td></tr>
       <tr><td>musicavideo</td><td><code>claude-fable-5</code></td><td>CLI</td><td>Product decision: test Opus 5.5, which beats Fable 5.1 on most system card tests and costs 60% less.</td><td><span class="prio media">MEDIUM</span></td></tr>
-      <tr><td>inemaccbot (10 profiles)</td><td>alias <code>sonnet</code>, effort low</td><td>CLI</td><td>Nothing now. Sonnet 5.5 arrives within weeks and the alias upgrades on its own.</td><td><span class="prio baixa">LOW</span></td></tr>
+      <tr><td>ARCKHÉccbot (10 profiles)</td><td>alias <code>sonnet</code>, effort low</td><td>CLI</td><td>Nothing now. Sonnet 5.5 arrives within weeks and the alias upgrades on its own.</td><td><span class="prio baixa">LOW</span></td></tr>
       <tr><td>Portal (site chat)</td><td>haiku-4.5</td><td>OpenRouter</td><td>Nothing now. Wait for Haiku 5.5.</td><td><span class="prio baixa">LOW</span></td></tr>
       <tr><td>iccmonit</td><td><code>claude-haiku-4-5-20251001</code></td><td>Python SDK</td><td>Keep it. If it ever moves to Opus 5.5, read the response by <code>type</code> (it uses <code>content[0].text</code> today, which breaks with thinking).</td><td><span class="prio baixa">LOW</span></td></tr>
-      <tr><td>claudebot, inemabot, dsh-sandbox</td><td>sonnet-4-6, opus-4-6, sonnet-4.5</td><td>various</td><td>Stopped legacy. Update only if it runs again.</td><td><span class="prio baixa">LOW</span></td></tr>
+      <tr><td>claudebot, ARCKHÉbot, dsh-sandbox</td><td>sonnet-4-6, opus-4-6, sonnet-4.5</td><td>various</td><td>Stopped legacy. Update only if it runs again.</td><td><span class="prio baixa">LOW</span></td></tr>
     </tbody>
   </table></div>
-  <p class="src">Not using Claude: inemanews, inemaeventos and the portal news feed (Groq), webmcp-readiness, inemacbot, agentehermes, dsh-orchestrator and cerebro-pro.</p>
+  <p class="src">Not using Claude: ARCKHÉnews, ARCKHÉeventos and the portal news feed (Groq), webmcp-readiness, ARCKHÉcbot, agentehermes, dsh-orchestrator and cerebro-pro.</p>
 </div></section>
 
 <section id="guia"><div class="wrap">
-  <span class="chip">Upgrade plan · step by step</span>
+  <span class="chip">Upgrade plan Â· step by step</span>
   <h2>From what unblocks the most to fine-tuning</h2>
   <p class="sub">Five steps with real commands. Order matters: without step 1, model switches never reach the services running the old CLI.</p>
 
@@ -419,7 +419,7 @@ effort: low</pre>
   <div class="phase"><div class="tag">2026-07-24</div><div class="d"><strong>Opus 5</strong><span>US$ 5/25 per million tokens.</span></div></div>
   <div class="phase"><div class="tag">2026-09-01</div><div class="d"><strong>Fable 5.1</strong><span>And Mythos 5.1; cache reads at US$ 0.25.</span></div></div>
   <div class="phase"><div class="tag">2026-09-22</div><div class="d"><strong>Opus 5.5</strong><span>US$ 4/20; the subject of this page.</span></div></div>
-  <div class="phase"><div class="tag">Coming soon</div><div class="d"><strong>Sonnet 5.5 · Haiku 5.5</strong><span>"In the coming weeks", according to the announcement.</span></div></div>
+  <div class="phase"><div class="tag">Coming soon</div><div class="d"><strong>Sonnet 5.5 Â· Haiku 5.5</strong><span>"In the coming weeks", according to the announcement.</span></div></div>
 </div></section>
 
 <section id="fontes"><div class="wrap">
@@ -428,33 +428,33 @@ effort: low</pre>
   <p class="sub">Research done on 2026-09-22, launch day: Anthropic's official documentation, third-party coverage and a read-only local inventory. Each chart uses a single source table. Self-reported numbers are marked as such.</p>
   <h3 class="h">Official (Anthropic)</h3>
   <ol class="srcs">
-    <li>[A] Announcement — <a href="https://www.anthropic.com/claude-opus-5-5">anthropic.com/claude-opus-5-5</a></li>
-    <li>[MP] Model overview — <a href="https://platform.claude.com/docs/en/models/opus-5-5/overview">platform.claude.com/…/opus-5-5/overview</a></li>
-    <li>[W] What's new — <a href="https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5">platform.claude.com/…/whats-new-opus-5-5</a></li>
-    <li>[MG] Migration guide — <a href="https://platform.claude.com/docs/en/models/opus-5-5/migration-guide">platform.claude.com/…/opus-5-5/migration-guide</a></li>
-    <li>[MO] Models overview — <a href="https://platform.claude.com/docs/en/about-claude/models/overview">platform.claude.com/…/models/overview</a></li>
-    <li>[PR] Pricing — <a href="https://platform.claude.com/docs/en/about-claude/pricing">platform.claude.com/…/pricing</a></li>
-    <li>[RN] Release notes — <a href="https://platform.claude.com/docs/en/release-notes/overview">platform.claude.com/…/release-notes</a></li>
-    <li>[SC] System Card Opus 5.5 — <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf">PDF</a></li>
-    <li>[SC5] System Card Opus 5 — <a href="https://www-cdn.anthropic.com/c5fbac3f0b1280a933ebd26d3cb8bb9f5bdeaf48/Claude%20Opus%205%20System%20Card.pdf">PDF</a></li>
+    <li>[A] Announcement â€” <a href="https://www.anthropic.com/claude-opus-5-5">anthropic.com/claude-opus-5-5</a></li>
+    <li>[MP] Model overview â€” <a href="https://platform.claude.com/docs/en/models/opus-5-5/overview">platform.claude.com/â€¦/opus-5-5/overview</a></li>
+    <li>[W] What's new â€” <a href="https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5">platform.claude.com/â€¦/whats-new-opus-5-5</a></li>
+    <li>[MG] Migration guide â€” <a href="https://platform.claude.com/docs/en/models/opus-5-5/migration-guide">platform.claude.com/â€¦/opus-5-5/migration-guide</a></li>
+    <li>[MO] Models overview â€” <a href="https://platform.claude.com/docs/en/about-claude/models/overview">platform.claude.com/â€¦/models/overview</a></li>
+    <li>[PR] Pricing â€” <a href="https://platform.claude.com/docs/en/about-claude/pricing">platform.claude.com/â€¦/pricing</a></li>
+    <li>[RN] Release notes â€” <a href="https://platform.claude.com/docs/en/release-notes/overview">platform.claude.com/â€¦/release-notes</a></li>
+    <li>[SC] System Card Opus 5.5 â€” <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf">PDF</a></li>
+    <li>[SC5] System Card Opus 5 â€” <a href="https://www-cdn.anthropic.com/c5fbac3f0b1280a933ebd26d3cb8bb9f5bdeaf48/Claude%20Opus%205%20System%20Card.pdf">PDF</a></li>
   </ol>
   <h3 class="h">Third parties</h3>
   <ol class="srcs">
-    <li>Artificial Analysis — <a href="https://artificialanalysis.ai/models/releases/claude-opus-5-5">release</a> · <a href="https://artificialanalysis.ai/leaderboards/models">leaderboard</a></li>
-    <li>GitHub Changelog — <a href="https://github.blog/changelog/2026-09-22-claude-opus-5-5-is-now-available-in-github-copilot/">Opus 5.5 / Copilot</a></li>
-    <li>CodeRabbit — <a href="https://www.coderabbit.ai/blog/opus-5-5-model-review">"More catches, different misses"</a></li>
-    <li>OrcaRouter — <a href="https://www.orcarouter.ai/blog/claude-opus-5-5-vs-claude-opus-5">Opus 5.5 vs Opus 5</a></li>
-    <li>The Decoder — <a href="https://the-decoder.com/claude-opus-5-5-matches-fable-5-1-at-40-percent-lower-cost-as-anthropic-promises-to-fix-claudish-writing/">the-decoder.com</a></li>
-    <li><a href="https://www.macrumors.com/2026/09/22/anthropic-claude-opus-5-5/">MacRumors</a> · <a href="https://9to5mac.com/2026/09/22/anthropic-upgrades-claude-with-new-opus-5-5-model-details-here/">9to5Mac</a> · <a href="https://www.xda-developers.com/anthropic-releases-claude-opus-55-and-its-not-just-more-powerful-its-cheaper-too/">XDA</a> · <a href="https://www.thurrott.com/a-i/anthropic/341913/anthropic-releases-claude-opus-5-5">Thurrott</a></li>
+    <li>Artificial Analysis â€” <a href="https://artificialanalysis.ai/models/releases/claude-opus-5-5">release</a> Â· <a href="https://artificialanalysis.ai/leaderboards/models">leaderboard</a></li>
+    <li>GitHub Changelog â€” <a href="https://github.blog/changelog/2026-09-22-claude-opus-5-5-is-now-available-in-github-copilot/">Opus 5.5 / Copilot</a></li>
+    <li>CodeRabbit â€” <a href="https://www.coderabbit.ai/blog/opus-5-5-model-review">"More catches, different misses"</a></li>
+    <li>OrcaRouter â€” <a href="https://www.orcarouter.ai/blog/claude-opus-5-5-vs-claude-opus-5">Opus 5.5 vs Opus 5</a></li>
+    <li>The Decoder â€” <a href="https://the-decoder.com/claude-opus-5-5-matches-fable-5-1-at-40-percent-lower-cost-as-anthropic-promises-to-fix-claudish-writing/">the-decoder.com</a></li>
+    <li><a href="https://www.macrumors.com/2026/09/22/anthropic-claude-opus-5-5/">MacRumors</a> Â· <a href="https://9to5mac.com/2026/09/22/anthropic-upgrades-claude-with-new-opus-5-5-model-details-here/">9to5Mac</a> Â· <a href="https://www.xda-developers.com/anthropic-releases-claude-opus-55-and-its-not-just-more-powerful-its-cheaper-too/">XDA</a> Â· <a href="https://www.thurrott.com/a-i/anthropic/341913/anthropic-releases-claude-opus-5-5">Thurrott</a></li>
   </ol>
 </div></section>
 
 <footer>
   <div class="wrap">
-    <div class="pill">Claude Opus 5.5</div><div class="pill">Research + plan</div><div class="pill">PT · EN · ES</div>
-    <p style="margin-top:18px">Claude Opus 5.5 · research from 2026-09-22 ·
-      <a href="https://github.com/inematds/claude-opus55">inematds/claude-opus55</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+    <div class="pill">Claude Opus 5.5</div><div class="pill">Research + plan</div><div class="pill">PT Â· EN Â· ES</div>
+    <p style="margin-top:18px">Claude Opus 5.5 Â· research from 2026-09-22 Â·
+      <a href="https://github.com/linnoff88-dev/claude-opus55">linnoff88-dev/claude-opus55</a> Â·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
@@ -462,16 +462,16 @@ effort: low</pre>
   (function(){
     var KEY='claude-opus55-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    try{ if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; } }catch(e){}
+    try{ if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='â˜€ï¸'; } }catch(e){}
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'☀️':'🌙';
+      t.textContent=light?'â˜€ï¸':'ðŸŒ™';
       try{ localStorage.setItem(KEY, light?'light':'dark'); }catch(e){}
     });
   })();
 </script>
 <script>
-var LOCALE='en-US', C={"ver_tabela": "Show data as a table", "item": "Item", "col_usd": "US$/M", "col_idx": "Index", "col_pts": "Count", "p_out_t": "Output price per million tokens", "p_out_s": "Output accounts for most of the cost of agents and bots.", "p_cache_t": "Cache read per million tokens", "p_cache_s": "Opus 5.5 reads cache at the same price as Sonnet 5.", "src_pr": "Source: Anthropic's official pricing [PR].", "b_t": "Opus 5.5 vs Opus 5 vs Fable 5.1 (system card)", "b_s": "Score in %, max effort, average of 5 runs. Terminal-Bench at xhigh.", "b_src": "Source: Opus 5.5 System Card, Table 8.1.A [SC]. Self-reported; several tests run by partners.", "hle": "HLE with tools", "aa_t": "Independent ranking: Artificial Analysis Intelligence Index", "aa_s": "Aggregate index of 10 evaluations (third party, not Anthropic). Read on 2026-09-22.", "aa_src": "Source: Artificial Analysis, leaderboard v4.3.2.", "inv_t": "Where each model appears in INEMA's projects", "inv_s": "Occurrences in code and config (no tests or price tables). The 17 schedulers count as opus-4-6 through the old CLI.", "inv_src": "Source: read-only local inventory, 2026-09-22.", "alias_opus": "alias opus (= 5.5)", "e_t": "Intelligence × cost per task", "e_s": "Artificial Analysis Intelligence Index. Line: Opus 5.5 at the five effort levels. Dots: competitors at their best effort.", "e_leg1": "Opus 5.5 (low → max)", "e_leg2": "Other models", "e_src": "Source: Artificial Analysis. Third party, not Anthropic.", "e_x": "cost per task (US$)", "e_aria": "Intelligence index by cost per task: Opus 5.5 at five effort levels and competitors", "e_col1": "Model / effort", "e_col3": "US$/task", "idx": "index", "por_tarefa": "/task"};
+var LOCALE='en-US', C={"ver_tabela": "Show data as a table", "item": "Item", "col_usd": "US$/M", "col_idx": "Index", "col_pts": "Count", "p_out_t": "Output price per million tokens", "p_out_s": "Output accounts for most of the cost of agents and bots.", "p_cache_t": "Cache read per million tokens", "p_cache_s": "Opus 5.5 reads cache at the same price as Sonnet 5.", "src_pr": "Source: Anthropic's official pricing [PR].", "b_t": "Opus 5.5 vs Opus 5 vs Fable 5.1 (system card)", "b_s": "Score in %, max effort, average of 5 runs. Terminal-Bench at xhigh.", "b_src": "Source: Opus 5.5 System Card, Table 8.1.A [SC]. Self-reported; several tests run by partners.", "hle": "HLE with tools", "aa_t": "Independent ranking: Artificial Analysis Intelligence Index", "aa_s": "Aggregate index of 10 evaluations (third party, not Anthropic). Read on 2026-09-22.", "aa_src": "Source: Artificial Analysis, leaderboard v4.3.2.", "inv_t": "Where each model appears in ARCKHÉ's projects", "inv_s": "Occurrences in code and config (no tests or price tables). The 17 schedulers count as opus-4-6 through the old CLI.", "inv_src": "Source: read-only local inventory, 2026-09-22.", "alias_opus": "alias opus (= 5.5)", "e_t": "Intelligence Ã— cost per task", "e_s": "Artificial Analysis Intelligence Index. Line: Opus 5.5 at the five effort levels. Dots: competitors at their best effort.", "e_leg1": "Opus 5.5 (low â†’ max)", "e_leg2": "Other models", "e_src": "Source: Artificial Analysis. Third party, not Anthropic.", "e_x": "cost per task (US$)", "e_aria": "Intelligence index by cost per task: Opus 5.5 at five effort levels and competitors", "e_col1": "Model / effort", "e_col3": "US$/task", "idx": "index", "por_tarefa": "/task"};
 (function(){
   var tip=document.getElementById('tip');
   function showTip(e,h){tip.innerHTML=h;tip.style.opacity=1;moveTip(e);}
@@ -498,7 +498,7 @@ var LOCALE='en-US', C={"ver_tabela": "Show data as a table", "item": "Item", "co
       h+='<div class="row"><div class="lab">'+(r.hl?'<b>'+esc(r.label)+'</b>':esc(r.label))+'</div><div class="bars">';
       r.values.forEach(function(v,i){
         var col=multi?o.series[i].color:(r.hl?'var(--s1)':'var(--neutral)');
-        var nm=multi?o.series[i].name+' · '+r.label:r.label;
+        var nm=multi?o.series[i].name+' Â· '+r.label:r.label;
         h+='<div class="bar" data-t="'+esc(nm)+'<br><b>'+esc(o.fmt(v))+'</b>"><div class="fill" style="width:'+Math.max(0.4,v/o.max*86)+'%;background:'+col+'"></div><span class="val">'+esc(o.fmt(v))+'</span></div>';
       });
       h+='</div></div>';
@@ -556,7 +556,7 @@ var LOCALE='en-US', C={"ver_tabela": "Show data as a table", "item": "Item", "co
       {label:'claude-opus-4-5',values:[1]},
       {label:'claude-opus-5-5',values:[0],hl:true}]});
 
-  // dispersão effort × custo
+  // dispersÃ£o effort Ã— custo
   (function(){
     var el=document.getElementById('c-effort');
     var line=[{e:'low',c:0.55,i:42},{e:'medium',c:1.34,i:51},{e:'high',c:1.82,i:54},{e:'xhigh',c:3.46,i:56},{e:'max',c:5.98,i:58}];
@@ -569,10 +569,10 @@ var LOCALE='en-US', C={"ver_tabela": "Show data as a table", "item": "Item", "co
     s+='<text x="'+((L+W-R)/2)+'" y="'+(H-4)+'" text-anchor="middle">'+esc(C.e_x)+'</text>';
     s+='<polyline fill="none" stroke="var(--s1)" stroke-width="2" points="'+line.map(function(p){return X(p.c)+','+Y(p.i);}).join(' ')+'"/>';
     others.forEach(function(p){var edge=p.c>6.5;
-      s+='<circle class="pt" data-r="5" cx="'+X(p.c)+'" cy="'+Y(p.i)+'" r="5" fill="var(--s2)" stroke="var(--card)" stroke-width="2" data-t="'+esc(p.n)+'<br>'+esc(C.idx)+' <b>'+p.i+'</b> · US$ '+fmt(p.c,2)+esc(C.por_tarefa)+'"/>'
+      s+='<circle class="pt" data-r="5" cx="'+X(p.c)+'" cy="'+Y(p.i)+'" r="5" fill="var(--s2)" stroke="var(--card)" stroke-width="2" data-t="'+esc(p.n)+'<br>'+esc(C.idx)+' <b>'+p.i+'</b> Â· US$ '+fmt(p.c,2)+esc(C.por_tarefa)+'"/>'
         +'<text x="'+(X(p.c)+(edge?-8:8))+'" y="'+(Y(p.i)-7)+'"'+(edge?' text-anchor="end"':'')+'>'+esc(p.n)+'</text>';});
     line.forEach(function(p){
-      s+='<circle class="pt" data-r="5.5" cx="'+X(p.c)+'" cy="'+Y(p.i)+'" r="5.5" fill="var(--s1)" stroke="var(--card)" stroke-width="2" data-t="Opus 5.5 ('+p.e+')<br>'+esc(C.idx)+' <b>'+p.i+'</b> · US$ '+fmt(p.c,2)+esc(C.por_tarefa)+'"/>'
+      s+='<circle class="pt" data-r="5.5" cx="'+X(p.c)+'" cy="'+Y(p.i)+'" r="5.5" fill="var(--s1)" stroke="var(--card)" stroke-width="2" data-t="Opus 5.5 ('+p.e+')<br>'+esc(C.idx)+' <b>'+p.i+'</b> Â· US$ '+fmt(p.c,2)+esc(C.por_tarefa)+'"/>'
         +'<text x="'+(X(p.c)-7)+'" y="'+(Y(p.i)-9)+'" text-anchor="end">'+p.e+'</text>';});
     s+='</svg>';
     el.innerHTML='<div class="ct">'+esc(C.e_t)+'</div><div class="cs">'+esc(C.e_s)+'</div>'

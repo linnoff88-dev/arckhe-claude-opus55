@@ -1,4 +1,4 @@
-﻿# Claude Opus 5.5 â€” Pesquisa e Plano de AtualizaÃ§Ã£o
+# Claude Opus 5.5 â€” Pesquisa e Plano de AtualizaÃ§Ã£o
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,17 +6,17 @@
 </div>
 
 
-[![Claude Opus 5.5](guia/assets/banner.jpg)](https://inematds.github.io/claude-opus55/guia/)
+[![Claude Opus 5.5](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
-Pesquisa sobre o **Claude Opus 5.5** (Anthropic, lanÃ§ado em 22/09/2026): preÃ§os, benchmarks em grÃ¡ficos, as mudanÃ§as de API e o plano de atualizaÃ§Ã£o dos sistemas INEMA.
+Pesquisa sobre o **Claude Opus 5.5** (Anthropic, lanÃ§ado em 22/09/2026): preÃ§os, benchmarks em grÃ¡ficos, as mudanÃ§as de API e o plano de atualizaÃ§Ã£o dos sistemas ARCKHÉ.
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/claude-opus55/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
-- ðŸ‡§ðŸ‡· PortuguÃªs: https://inematds.github.io/claude-opus55/guia/
-- ðŸ‡ºðŸ‡¸ English: https://inematds.github.io/claude-opus55/guia/en/
-- ðŸ‡ªðŸ‡¸ EspaÃ±ol: https://inematds.github.io/claude-opus55/guia/es/
+- ðŸ‡§ðŸ‡· PortuguÃªs: https://linnoff88-dev.github.io/
+- ðŸ‡ºðŸ‡¸ English: https://linnoff88-dev.github.io/
+- ðŸ‡ªðŸ‡¸ EspaÃ±ol: https://linnoff88-dev.github.io/
 
 ## Resumo
 

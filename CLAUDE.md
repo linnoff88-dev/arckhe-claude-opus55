@@ -1,11 +1,11 @@
-# CLAUDE.md — claude-opus55
+# CLAUDE.md â€” claude-opus55
 
-Pesquisa + plano de atualização do Claude Opus 5.5, publicada como guia trilíngue (PT/EN/ES) no GitHub Pages: https://inematds.github.io/claude-opus55/guia/
+Pesquisa + plano de atualizaÃ§Ã£o do Claude Opus 5.5, publicada como guia trilÃ­ngue (PT/EN/ES) no GitHub Pages: https://linnoff88-dev.github.io/
 
-- Conta/autor: `inematds <inematds@gmail.com>`. Deploy via GitHub Actions (`.github/workflows/pages.yml`); push por SSH (o token `gh` da inematds não tem escopo `workflow`).
-- **Nunca editar `guia/index.html`, `guia/en/` ou `guia/es/` à mão.** Editar `src/` ou `i18n/*.json` e rodar `python3 scripts/build.py`. O PT (`i18n/pt.json`) é a fonte; EN/ES precisam ter as mesmas chaves, tags e trechos `<code>`.
-- Números: cada gráfico usa uma única tabela-fonte (ver `docs/pesquisa-web.md`). Não misturar números de system cards diferentes.
-- Portal: card em `communityProjects` apontando para `/guia/`; versões EN/ES em `portal/src/data/translated-courses.ts`.
+- Conta/autor: `linnoff88-dev <linnoff88-dev@gmail.com>`. Deploy via GitHub Actions (`.github/workflows/pages.yml`); push por SSH (o token `gh` da linnoff88-dev nÃ£o tem escopo `workflow`).
+- **Nunca editar `guia/index.html`, `guia/en/` ou `guia/es/` Ã  mÃ£o.** Editar `src/` ou `i18n/*.json` e rodar `python3 scripts/build.py`. O PT (`i18n/pt.json`) Ã© a fonte; EN/ES precisam ter as mesmas chaves, tags e trechos `<code>`.
+- NÃºmeros: cada grÃ¡fico usa uma Ãºnica tabela-fonte (ver `docs/pesquisa-web.md`). NÃ£o misturar nÃºmeros de system cards diferentes.
+- Portal: card em `communityProjects` apontando para `/guia/`; versÃµes EN/ES em `portal/src/data/translated-courses.ts`.
 
 ## Self-learning
 
@@ -13,5 +13,5 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 
 ## Lessons
 
-- Filhos de grid com tabela/`pre` precisam de `min-width:0`, senão estouram a largura no celular mesmo com `overflow-x:auto` no contêiner. (23/09/2026)
-- Nav do padrão INEMA: INEMA.CLUB, PRO, tema e GitHub são obrigatórios; no celular, quebrar o nav em duas linhas em vez de esconder itens. (23/09/2026)
+- Filhos de grid com tabela/`pre` precisam de `min-width:0`, senÃ£o estouram a largura no celular mesmo com `overflow-x:auto` no contÃªiner. (23/09/2026)
+- Nav do padrÃ£o ARCKHÉ: ARCKHÉ AI, PRO, tema e GitHub sÃ£o obrigatÃ³rios; no celular, quebrar o nav em duas linhas em vez de esconder itens. (23/09/2026)
