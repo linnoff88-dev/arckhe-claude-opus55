@@ -82,7 +82,7 @@
       {label:'claude-opus-4-5',values:[1]},
       {label:'claude-opus-5-5',values:[0],hl:true}]});
 
-  // dispersão effort × custo
+  // dispersêo effort × custo
   (function(){
     var el=document.getElementById('c-effort');
     var line=[{e:'low',c:0.55,i:42},{e:'medium',c:1.34,i:51},{e:'high',c:1.82,i:54},{e:'xhigh',c:3.46,i:56},{e:'max',c:5.98,i:58}];

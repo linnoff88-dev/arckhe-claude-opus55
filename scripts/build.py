@@ -3,7 +3,7 @@
 
 Fonte única: src/guia.template.html + src/*.css + src/charts.js + i18n/<idioma>.json.
 Valida antes de gravar: mesmas chaves do PT em cada idioma, mesmas tags HTML e os
-mesmos trechos <code> por chave (a tradução não pode mexer em código), e nenhum {{ }} sobrando.
+mesmos trechos <code> por chave (a traduçêo nêo pode mexer em código), e nenhum {{ }} sobrando.
 Uso: python3 scripts/build.py
 """
 import json, re, sys
