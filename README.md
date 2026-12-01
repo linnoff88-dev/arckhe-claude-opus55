@@ -1,6 +1,6 @@
 # Claude Opus 5.5 — Pesquisa e Plano de Atualização
 
-[![Claude Opus 5.5](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-opus55/guia/)
+[![Claude Opus 5.5](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-opus55/guia/index.html)
 
 Pesquisa sobre o **Claude Opus 5.5** (Anthropic, lançado em 22/09/2026): preços, benchmarks em gráficos, as mudanças de API e o plano de atualização dos sistemas ARCKHÉ AI.
 
