@@ -1,6 +1,6 @@
 # CLAUDE.md ê¢â¬â claude-opus55
 
-Pesquisa + plano de atualizaêÂ§êÂ£o do Claude Opus 5.5, publicada como guia trilêÂ­ngue (PT/EN/ES) no GitHub Pages: https://linnoff88-dev.github.io/
+Pesquisa + plano de atualizaêÂ§êÂ£o do Claude Opus 5.5, publicada como guia trilêÂ­ngue (PT/EN/ES) no GitHub Pages: https://linnoff88-dev.github.io/arckhe-claude-opus55/
 
 - Conta/autor: `linnoff88-dev <linnoff88-dev@gmail.com>`. Deploy via GitHub Actions (`.github/workflows/pages.yml`); push por SSH (o token `gh` da linnoff88-dev nêÂ£o tem escopo `workflow`).
 - **Nunca editar `guia/index.html`, `guia/en/` ou `guia/es/` êÂ  mêÂ£o.** Editar `src/` ou `i18n/*.json` e rodar `python3 scripts/build.py`. O PT (`i18n/pt.json`) êÂ© a fonte; EN/ES precisam ter as mesmas chaves, tags e trechos `<code>`.

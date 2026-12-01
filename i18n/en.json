@@ -216,7 +216,7 @@
     "effp_r_xhigh": "Authorâ€™s pick",
     "effp_r_max": "2ê— the cost of xhigh, with more bugs",
     "effp_r_ultra": "Spawned no workflows; behaved like xhigh",
-    "effp_after": "The GPT-6 Astra experiment with the same design reached the same pattern: the top level was not the preferred one, and there the winner was <code>medium</code>. Charts, the eight patterns and the data limits are in <a href=\"https://linnoff88-dev.github.io/ in practice</a>.",
+    "effp_after": "The GPT-6 Astra experiment with the same design reached the same pattern: the top level was not the preferred one, and there the winner was <code>medium</code>. Charts, the eight patterns and the data limits are in <a href=\"https://linnoff88-dev.github.io/arckhe-claude-opus55/ in practice</a>.",
     "effp_op_t": "Neiâ€™s take",
     "effp_op": "Running Opus 5.5 on <code>medium</code> is the best option for everyday work. Go up to <code>high</code> when you need more reasoning and keep <code>xhigh</code> for extreme cases. The same goes for GPT-6 Astra. <code>max</code> stays out. This is a recorded opinion, not a rule."
   },

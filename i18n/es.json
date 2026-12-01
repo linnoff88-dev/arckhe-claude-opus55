@@ -216,7 +216,7 @@
     "effp_r_xhigh": "Preferido por el autor",
     "effp_r_max": "2êâ el costo de xhigh y con mêÂ¡s bugs",
     "effp_r_ultra": "No creêÂ³ workflows; funcionêÂ³ como xhigh",
-    "effp_after": "El experimento de GPT-6 Astra con el mismo diseêÂ±o llegêÂ³ al mismo patrêÂ³n: el nivel mêÂ¡ximo no fue el preferido, y allêÂ­ ganêÂ³ <code>medium</code>. GrêÂ¡ficos, los ocho patrones y los lêÂ­mites de los datos estêÂ¡n en <a href=\"https://linnoff88-dev.github.io/ en la prêÂ¡ctica</a>.",
+    "effp_after": "El experimento de GPT-6 Astra con el mismo diseêÂ±o llegêÂ³ al mismo patrêÂ³n: el nivel mêÂ¡ximo no fue el preferido, y allêÂ­ ganêÂ³ <code>medium</code>. GrêÂ¡ficos, los ocho patrones y los lêÂ­mites de los datos estêÂ¡n en <a href=\"https://linnoff88-dev.github.io/arckhe-claude-opus55/ en la prêÂ¡ctica</a>.",
     "effp_op_t": "OpiniêÂ³n de Nei",
     "effp_op": "Usar Opus 5.5 en <code>medium</code> es la mejor opciêÂ³n para el dêÂ­a a dêÂ­a. Sube a <code>high</code> cuando haga falta mêÂ¡s razonamiento y deja <code>xhigh</code> para casos extremos. Lo mismo vale para GPT-6 Astra. <code>max</code> queda fuera. Es una opiniêÂ³n registrada, no una regla."
   },

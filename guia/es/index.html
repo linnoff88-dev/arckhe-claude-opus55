@@ -2,29 +2,30 @@
 <!-- GERADO por scripts/build.py a partir de src/guia.template.html + i18n/<idioma>.json. NêÂ£o edite o HTML gerado. -->
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude Opus 5.5 ê¢â¬â InvestigaciêÂ³n y plan de actualizaciêÂ³n</title>
 <meta name="description" content="InvestigaciêÂ³n sobre Claude Opus 5.5 (lanzado el 22/09/2026): precios, grêÂ¡ficos de benchmarks, cambios en la API y el plan de actualizaciêÂ³n de los sistemas de ARCKHê.">
 <meta property="og:title" content="Claude Opus 5.5 ê¢â¬â InvestigaciêÂ³n y plan de actualizaciêÂ³n">
 <meta property="og:description" content="InvestigaciêÂ³n sobre Claude Opus 5.5 (lanzado el 22/09/2026): precios, grêÂ¡ficos de benchmarks, cambios en la API y el plan de actualizaciêÂ³n de los sistemas de ARCKHê.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-claude-opus55/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-claude-opus55/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-claude-opus55/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-claude-opus55/
+<link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-claude-opus55/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -53,7 +54,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -82,7 +83,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -98,14 +99,14 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
   /* ê¢ââ¬ê¢ââ¬ extensêÂµes desta pêÂ¡gina (grêÂ¡ficos, tabelas, notas, idiomas). O CSS do template fica intacto. ê¢ââ¬ê¢ââ¬ */
-  :root{ --s1:#d95926; --s2:#3987e5; --s3:#199e70; --neutral:#4a4a56; --grid:#272730; --ok:#6fae6f; --warn:#d9b25a; --bad:#e06a5a; }
+  :root{ --s1:#d95926; --s2:#3987e5; --s3:#199e70; --neutral:#4a4a56; --grid:#26263a; --ok:#6fae6f; --warn:#d9b25a; --bad:#e06a5a; }
   body.light{ --s1:#eb6834; --s2:#2a78d6; --s3:#1baf7a; --neutral:#c3c4cc; --grid:#e1e3ea; --ok:#2f7d32; --warn:#8a6400; --bad:#b3261e; }
   body.light nav{background:rgba(246,247,249,.85)}
   code{font-size:.86em;background:var(--bg2);border:1px solid var(--line);border-radius:5px;padding:1px 5px;word-break:break-word}
   pre code{background:none;border:0;padding:0;font-size:inherit}
   .lang{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-family:Sora;font-size:.78rem;font-weight:600}
   .lang a{padding:.45em .6em;color:var(--mut)}
-  .lang a.on{background:var(--amb);color:#1a1206}
+  .lang a.on{background:var(--amb);color:#0a0a14}
   .stat .v{font-family:Sora;font-weight:800;font-size:2rem;letter-spacing:-.02em;color:var(--txt);margin:.1em 0}
   .stat .k{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amb);font-family:Sora;font-weight:600}
   ul.feat{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
@@ -180,7 +181,7 @@
     <a class="sec" href="#guia">Plan</a>
     <span class="lang" aria-label="Idioma"><a href="../" class="" hreflang="pt-BR">PT</a><a href="../en/" class="" hreflang="en">EN</a><a href="./" class="on" hreflang="es">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/claude-opus55" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-claude-opus55" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -193,10 +194,10 @@
       <p class="lead">Precios, benchmarks, quêÂ© cambia en la API y quêÂ© actualizar en cada sistema para usar el nuevo modelo.</p>
       <div class="cta">
         <a class="btn" href="#guia">Ver el plan de actualizaciêÂ³n</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/claude-opus55" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-claude-opus55" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner de Claude Opus 5.5: investigaciêÂ³n y plan de actualizaciêÂ³n"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner de Claude Opus 5.5: investigaciêÂ³n y plan de actualizaciêÂ³n"></figure>
   </div>
 </header>
 
@@ -278,7 +279,7 @@
       <tr><td>ultracode</td><td>1h35m</td><td>US$ 18,69</td><td>?</td><td>42</td><td>No creêÂ³ workflows; funcionêÂ³ como xhigh</td></tr>
     </tbody>
   </table></div>
-  <p class="sub">El experimento de GPT-6 Astra con el mismo diseêÂ±o llegêÂ³ al mismo patrêÂ³n: el nivel mêÂ¡ximo no fue el preferido, y allêÂ­ ganêÂ³ <code>medium</code>. GrêÂ¡ficos, los ocho patrones y los lêÂ­mites de los datos estêÂ¡n en <a href="https://linnoff88-dev.github.io/ en la prêÂ¡ctica</a>.</p>
+  <p class="sub">El experimento de GPT-6 Astra con el mismo diseêÂ±o llegêÂ³ al mismo patrêÂ³n: el nivel mêÂ¡ximo no fue el preferido, y allêÂ­ ganêÂ³ <code>medium</code>. GrêÂ¡ficos, los ocho patrones y los lêÂ­mites de los datos estêÂ¡n en <a href="https://linnoff88-dev.github.io/arckhe-claude-opus55/ en la prêÂ¡ctica</a>.</p>
   <div class="note" style="border-left-color:var(--amb)"><strong class="t">OpiniêÂ³n de Nei</strong>
     <p>Usar Opus 5.5 en <code>medium</code> es la mejor opciêÂ³n para el dêÂ­a a dêÂ­a. Sube a <code>high</code> cuando haga falta mêÂ¡s razonamiento y deja <code>xhigh</code> para casos extremos. Lo mismo vale para GPT-6 Astra. <code>max</code> queda fuera. Es una opiniêÂ³n registrada, no una regla.</p>
   </div>
@@ -453,7 +454,7 @@ effort: low</pre>
   <div class="wrap">
     <div class="pill">Claude Opus 5.5</div><div class="pill">InvestigaciêÂ³n + plan</div><div class="pill">PT êÂ· EN êÂ· ES</div>
     <p style="margin-top:18px">Claude Opus 5.5 êÂ· investigaciêÂ³n del 22/09/2026 êÂ·
-      <a href="https://github.com/linnoff88-dev/claude-opus55">linnoff88-dev/claude-opus55</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-claude-opus55">linnoff88-dev/claude-opus55</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>

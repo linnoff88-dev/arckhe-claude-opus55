@@ -2,22 +2,51 @@
 <!-- GERADO por scripts/build.py a partir de src/guia.template.html + i18n/<idioma>.json. NêÂ£o edite o HTML gerado. -->
 <html lang="{{HTMLLANG}}">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{t:meta_title}}</title>
 <meta name="description" content="{{t:meta_desc}}">
 <meta property="og:title" content="{{t:meta_title}}">
 <meta property="og:description" content="{{t:meta_desc}}">
-<meta property="og:image" content="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-claude-opus55/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-claude-opus55/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-claude-opus55/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-claude-opus55/
+<link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-claude-opus55/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
 {{CSS}}
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style>
 </head>
 <body>
@@ -40,7 +69,7 @@
     <a class="sec" href="#guia">{{t:nav_plano}}</a>
     <span class="lang" aria-label="{{t:lang_label}}"><a href="{{L_PT}}" class="{{ON_PT}}" hreflang="pt-BR">PT</a><a href="{{L_EN}}" class="{{ON_EN}}" hreflang="en">EN</a><a href="{{L_ES}}" class="{{ON_ES}}" hreflang="es">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="{{t:theme_label}}" title="{{t:theme_label}}">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/claude-opus55" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-claude-opus55" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -53,7 +82,7 @@
       <p class="lead">{{t:hero_lead}}</p>
       <div class="cta">
         <a class="btn" href="#guia">{{t:hero_cta}}</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/claude-opus55" target="_blank" rel="noopener">{{t:hero_cta2}}</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-claude-opus55" target="_blank" rel="noopener">{{t:hero_cta2}}</a>
       </div>
     </div>
     <figure><img src="{{BANNER}}" alt="{{t:hero_alt}}"></figure>
@@ -313,7 +342,7 @@ effort: low</pre>
   <div class="wrap">
     <div class="pill">Claude Opus 5.5</div><div class="pill">{{t:pill2}}</div><div class="pill">PT êÂ· EN êÂ· ES</div>
     <p style="margin-top:18px">Claude Opus 5.5 êÂ· {{t:foot_nota}} êÂ·
-      <a href="https://github.com/linnoff88-dev/claude-opus55">linnoff88-dev/claude-opus55</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-claude-opus55">linnoff88-dev/claude-opus55</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>
