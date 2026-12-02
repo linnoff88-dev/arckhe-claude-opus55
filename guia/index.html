@@ -6,9 +6,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude Opus 5.5 ê¢â¬â Pesquisa e Plano de AtualizaêÂ§êÂ£o</title>
-<meta name="description" content="Pesquisa sobre o Claude Opus 5.5 (lanêÂ§ado em 22/09/2026): preêÂ§os, benchmarks em grêÂ¡ficos, mudanêÂ§as de API e o plano de atualizaêÂ§êÂ£o dos sistemas ARCKHê.">
+<meta name="description" content="Pesquisa sobre o Claude Opus 5.5 (lanêÂ§ado em 22/09/2026): preêÂ§os, benchmarks em grêÂ¡ficos, mudanêÂ§as de API e o plano de atualizaêÂ§êÂ£o dos sistemas ARCKHÉ.">
 <meta property="og:title" content="Claude Opus 5.5 ê¢â¬â Pesquisa e Plano de AtualizaêÂ§êÂ£o">
-<meta property="og:description" content="Pesquisa sobre o Claude Opus 5.5 (lanêÂ§ado em 22/09/2026): preêÂ§os, benchmarks em grêÂ¡ficos, mudanêÂ§as de API e o plano de atualizaêÂ§êÂ£o dos sistemas ARCKHê.">
+<meta property="og:description" content="Pesquisa sobre o Claude Opus 5.5 (lanêÂ§ado em 22/09/2026): preêÂ§os, benchmarks em grêÂ¡ficos, mudanêÂ§as de API e o plano de atualizaêÂ§êÂ£o dos sistemas ARCKHÉ.">
 <meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-claude-opus55/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-claude-opus55/
 <link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-claude-opus55/
@@ -45,8 +45,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHê{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHê:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -168,9 +168,9 @@
   <a class="brand" href="#top"><span class="emoji">ê°Å¸Â§Â </span> Opus 5.5</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="ARCKHê" href="https://ARCKHê AI" target="_blank" rel="noopener">ARCKHê AI</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://ARCKHê.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">Resumo</a>
@@ -319,7 +319,7 @@ client.messages.create(model=<span class="s">"claude-opus-5-5"</span>, max_token
 
 <section id="sistemas"><div class="wrap">
   <span class="chip">Sistemas</span>
-  <h2>Onde o Claude roda hoje nos sistemas ARCKHê</h2>
+  <h2>Onde o Claude roda hoje nos sistemas ARCKHÉ</h2>
   <p class="sub">InventêÂ¡rio somente leitura do servidor em 22/09/2026: modelo, forma de chamada, o que fazer e prioridade.</p>
   <div class="note"><strong class="t">Dois achados que vêÂªm antes de qualquer troca de modelo</strong>
     <ul><li><b>HêÂ¡ dois <code>claude</code> instalados.</b> <code>~/.local/bin/claude</code> êÂ© a 2.1.280 e <code>/usr/bin/claude</code> êÂ© a 2.1.63, de um npm global antigo. Os 17 <code>yt-scheduler*.service</code> e dois crons pêÂµem <code>/usr/bin</code> antes no PATH, entêÂ£o rodam a versêÂ£o antiga, que usa o <code>claude-opus-4-6</code> por padrêÂ£o. Trocar modelo em config nêÂ£o chega neles.</li><li><b>O openpcbotv2 usa o Agent SDK 0.2.50</b>, que traz um CLI 2.1.50 embutido. Primeiro atualizar o SDK, depois trocar o ID.</li></ul>
@@ -334,15 +334,15 @@ client.messages.create(model=<span class="s">"claude-opus-5-5"</span>, max_token
       <tr><td>openpcbotv3 (tiers OpenRouter)</td><td>haiku-4.5 / sonnet-5</td><td>OpenRouter, <code>temperature 0.4</code></td><td>Se o tier premium virar Opus 5.5, tirar o <code>temperature</code>. Corrigir a tabela de preêÂ§o do opus-5 (estêÂ¡ 15/75; o certo êÂ© 5/25).</td><td><span class="prio media">Mêâ°DIA</span></td></tr>
       <tr><td><b>cerebro-vip</b> (API de chat)</td><td>opus-4.8, sonnet-5, fable-5 (padrêÂ£o glm-5.2)</td><td>OpenRouter, <code>temperature 0.2</code></td><td>Incluir o Opus 5.5 na lista e nêÂ£o enviar <code>temperature</code> para modelos Claude 4.7+.</td><td><span class="prio media">Mêâ°DIA</span></td></tr>
       <tr><td>Crons do cerebro-vip e do telegramtopicosindex</td><td>alias <code>sonnet</code></td><td>CLI 2.1.63</td><td>Mesma correêÂ§êÂ£o de PATH dos schedulers.</td><td><span class="prio media">Mêâ°DIA</span></td></tr>
-      <tr><td>ARCKHêccvbot (parado)</td><td><code>claude-opus-5</code>, effort low</td><td>CLI</td><td>Trocar para <code>claude-opus-5-5</code> quando for reativado.</td><td><span class="prio media">Mêâ°DIA</span></td></tr>
+      <tr><td>ARCKHÉccvbot (parado)</td><td><code>claude-opus-5</code>, effort low</td><td>CLI</td><td>Trocar para <code>claude-opus-5-5</code> quando for reativado.</td><td><span class="prio media">Mêâ°DIA</span></td></tr>
       <tr><td>musicavideo</td><td><code>claude-fable-5</code></td><td>CLI</td><td>DecisêÂ£o de produto: testar o Opus 5.5, que no system card supera o Fable 5.1 na maioria dos testes e custa 60% menos.</td><td><span class="prio media">Mêâ°DIA</span></td></tr>
-      <tr><td>ARCKHêccbot (10 perfis)</td><td>alias <code>sonnet</code>, effort low</td><td>CLI</td><td>Nada agora. O Sonnet 5.5 chega em semanas e o alias sobe sozinho.</td><td><span class="prio baixa">BAIXA</span></td></tr>
+      <tr><td>ARCKHÉccbot (10 perfis)</td><td>alias <code>sonnet</code>, effort low</td><td>CLI</td><td>Nada agora. O Sonnet 5.5 chega em semanas e o alias sobe sozinho.</td><td><span class="prio baixa">BAIXA</span></td></tr>
       <tr><td>Portal (chat do site)</td><td>haiku-4.5</td><td>OpenRouter</td><td>Nada agora. Aguardar o Haiku 5.5.</td><td><span class="prio baixa">BAIXA</span></td></tr>
       <tr><td>iccmonit</td><td><code>claude-haiku-4-5-20251001</code></td><td>SDK Python</td><td>Manter. Se um dia for para o Opus 5.5, ler a resposta por <code>type</code> (hoje usa <code>content[0].text</code>, que quebra com thinking).</td><td><span class="prio baixa">BAIXA</span></td></tr>
-      <tr><td>claudebot, ARCKHêbot, dsh-sandbox</td><td>sonnet-4-6, opus-4-6, sonnet-4.5</td><td>vêÂ¡rios</td><td>Legado parado. Atualizar sêÂ³ se voltar a rodar.</td><td><span class="prio baixa">BAIXA</span></td></tr>
+      <tr><td>claudebot, ARCKHÉbot, dsh-sandbox</td><td>sonnet-4-6, opus-4-6, sonnet-4.5</td><td>vêÂ¡rios</td><td>Legado parado. Atualizar sêÂ³ se voltar a rodar.</td><td><span class="prio baixa">BAIXA</span></td></tr>
     </tbody>
   </table></div>
-  <p class="src">NêÂ£o usam Claude: ARCKHênews, ARCKHêeventos e as novidades do portal (Groq), webmcp-readiness, ARCKHêcbot, agentehermes, dsh-orchestrator e cerebro-pro.</p>
+  <p class="src">NêÂ£o usam Claude: ARCKHÉnews, ARCKHÉeventos e as novidades do portal (Groq), webmcp-readiness, ARCKHÉcbot, agentehermes, dsh-orchestrator e cerebro-pro.</p>
 </div></section>
 
 <section id="guia"><div class="wrap">
@@ -455,7 +455,7 @@ effort: low</pre>
     <div class="pill">Claude Opus 5.5</div><div class="pill">Pesquisa + plano</div><div class="pill">PT êÂ· EN êÂ· ES</div>
     <p style="margin-top:18px">Claude Opus 5.5 êÂ· pesquisa de 22/09/2026 êÂ·
       <a href="https://github.com/linnoff88-dev/arckhe-claude-opus55">linnoff88-dev/claude-opus55</a> êÂ·
-      <a href="https://ARCKHê AI">ARCKHê AI</a></p>
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
@@ -472,7 +472,7 @@ effort: low</pre>
   })();
 </script>
 <script>
-var LOCALE='pt-BR', C={"ver_tabela": "Ver dados em tabela", "item": "Item", "col_usd": "US$/M", "col_idx": "êÂndice", "col_pts": "Pontos", "p_out_t": "PreêÂ§o de saêÂ­da por milhêÂ£o de tokens", "p_out_s": "A saêÂ­da concentra a maior parte do custo de agentes e bots.", "p_cache_t": "Cache read por milhêÂ£o de tokens", "p_cache_s": "O Opus 5.5 lêÂª cache pelo mesmo preêÂ§o do Sonnet 5.", "src_pr": "Fonte: preêÂ§os oficiais da Anthropic [PR].", "b_t": "Opus 5.5 vs Opus 5 vs Fable 5.1 (system card)", "b_s": "PontuaêÂ§êÂ£o em %, effort max, mêÂ©dia de 5 execuêÂ§êÂµes. Terminal-Bench em xhigh.", "b_src": "Fonte: System Card do Opus 5.5, Tabela 8.1.A [SC]. Auto-reportado; vêÂ¡rios testes rodados por parceiros.", "hle": "HLE com tools", "aa_t": "Ranking independente: Artificial Analysis Intelligence Index", "aa_s": "êÂndice agregado de 10 avaliaêÂ§êÂµes (terceiro, nêÂ£o Anthropic). Lido em 22/09/2026.", "aa_src": "Fonte: Artificial Analysis, leaderboard v4.3.2.", "inv_t": "Onde cada modelo aparece nos projetos ARCKHê", "inv_s": "Pontos em cêÂ³digo e config (sem testes nem tabelas de preêÂ§o). Os 17 schedulers entram como opus-4-6 pelo CLI antigo.", "inv_src": "Fonte: inventêÂ¡rio local somente leitura, 22/09/2026.", "alias_opus": "alias opus (= 5.5)", "e_t": "InteligêÂªncia êâ custo por tarefa", "e_s": "Artificial Analysis Intelligence Index. Linha: Opus 5.5 nos cinco nêÂ­veis de effort. Pontos: concorrentes no melhor effort.", "e_leg1": "Opus 5.5 (low ê¢â â max)", "e_leg2": "Outros modelos", "e_src": "Fonte: Artificial Analysis. Terceiro, nêÂ£o Anthropic.", "e_x": "custo por tarefa (US$)", "e_aria": "êÂndice de inteligêÂªncia por custo por tarefa: Opus 5.5 em cinco nêÂ­veis de effort e concorrentes", "e_col1": "Modelo / effort", "e_col3": "US$/tarefa", "idx": "êÂ­ndice", "por_tarefa": "/tarefa"};
+var LOCALE='pt-BR', C={"ver_tabela": "Ver dados em tabela", "item": "Item", "col_usd": "US$/M", "col_idx": "êÂndice", "col_pts": "Pontos", "p_out_t": "PreêÂ§o de saêÂ­da por milhêÂ£o de tokens", "p_out_s": "A saêÂ­da concentra a maior parte do custo de agentes e bots.", "p_cache_t": "Cache read por milhêÂ£o de tokens", "p_cache_s": "O Opus 5.5 lêÂª cache pelo mesmo preêÂ§o do Sonnet 5.", "src_pr": "Fonte: preêÂ§os oficiais da Anthropic [PR].", "b_t": "Opus 5.5 vs Opus 5 vs Fable 5.1 (system card)", "b_s": "PontuaêÂ§êÂ£o em %, effort max, mêÂ©dia de 5 execuêÂ§êÂµes. Terminal-Bench em xhigh.", "b_src": "Fonte: System Card do Opus 5.5, Tabela 8.1.A [SC]. Auto-reportado; vêÂ¡rios testes rodados por parceiros.", "hle": "HLE com tools", "aa_t": "Ranking independente: Artificial Analysis Intelligence Index", "aa_s": "êÂndice agregado de 10 avaliaêÂ§êÂµes (terceiro, nêÂ£o Anthropic). Lido em 22/09/2026.", "aa_src": "Fonte: Artificial Analysis, leaderboard v4.3.2.", "inv_t": "Onde cada modelo aparece nos projetos ARCKHÉ", "inv_s": "Pontos em cêÂ³digo e config (sem testes nem tabelas de preêÂ§o). Os 17 schedulers entram como opus-4-6 pelo CLI antigo.", "inv_src": "Fonte: inventêÂ¡rio local somente leitura, 22/09/2026.", "alias_opus": "alias opus (= 5.5)", "e_t": "InteligêÂªncia êâ custo por tarefa", "e_s": "Artificial Analysis Intelligence Index. Linha: Opus 5.5 nos cinco nêÂ­veis de effort. Pontos: concorrentes no melhor effort.", "e_leg1": "Opus 5.5 (low ê¢â â max)", "e_leg2": "Outros modelos", "e_src": "Fonte: Artificial Analysis. Terceiro, nêÂ£o Anthropic.", "e_x": "custo por tarefa (US$)", "e_aria": "êÂndice de inteligêÂªncia por custo por tarefa: Opus 5.5 em cinco nêÂ­veis de effort e concorrentes", "e_col1": "Modelo / effort", "e_col3": "US$/tarefa", "idx": "êÂ­ndice", "por_tarefa": "/tarefa"};
 (function(){
   var tip=document.getElementById('tip');
   function showTip(e,h){tip.innerHTML=h;tip.style.opacity=1;moveTip(e);}

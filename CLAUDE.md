@@ -14,4 +14,4 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 ## Lessons
 
 - Filhos de grid com tabela/`pre` precisam de `min-width:0`, senêÂ£o estouram a largura no celular mesmo com `overflow-x:auto` no contêÂªiner. (23/09/2026)
-- Nav do padrêÂ£o ARCKHê: ARCKHê AI, PRO, tema e GitHub sêÂ£o obrigatêÂ³rios; no celular, quebrar o nav em duas linhas em vez de esconder itens. (23/09/2026)
+- Nav do padrêÂ£o ARCKHÉ: ARCKHÉ AI, PRO, tema e GitHub sêÂ£o obrigatêÂ³rios; no celular, quebrar o nav em duas linhas em vez de esconder itens. (23/09/2026)
